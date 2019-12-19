@@ -19,7 +19,9 @@ Nhu cầu in trên vải tại Đà Nẵng ngày càng tăng, bởi sự phát t
 ✓ Một số sản phẩm in trên vải tại Đà Nẵng của BICI bạn có thể tham khảo:
 
 ✓ Mũ
-✓Áo 
+
+✓Áo
+ 
 ✓ Tạp dề
 
 **3. Địa điểm in trên vải ở Đà Nẵng**
