@@ -1,6 +1,6 @@
 Dịch vị làm áo thun màu đen hiện nay rất được nhiều người ưa chuộng và sử dụng. Trong rất nhiều địa chỉ có mặt trên thị trường thì đồng phục BiCi luôn là địa chỉ tin cậy và nhiều năm qua được khách hàng tin tưởng. Hãy cùng chúng tôi làm rõ lý do tại sao địa chỉ này uy tín và lấy được niềm tin tình cảm và sự yêu thích từ phía khách hàng đến vậy nhé.
 
-_**1. Giới thiệu về Công ty TNHH BiCi Center**_
+**1. Giới thiệu về Công ty TNHH BiCi Center**
 
 ✓ Công ty TNHH BiCi center được thành lập từ năm 2013, công ty được người tiêu dùng biết đến qua những tên gọi quen thuộc khác như: BiCi, BiCi center , đồng phục BiCi center …
 
