@@ -1,0 +1,7 @@
+Áo đồng phục quán nhậu Dê Hậu được làm bằng chất liệu cá sấu co giãn 4 chiều loại tốt. Áo áo màu đen, được đặt hàng theo yêu cầu tại xưởng in áo đồng phục - đồng phục BiCi. Đây là một mẫu đồng phục quán nhậu đẹp mà bạn có thể tham khảo về thiết kế, hình ảnh cùng chất liệu, kiểu dáng và suy nghĩ, lựa chọn cho mình mẫu áo đồng phục thật đẹp và chuyên nghiệp cho nhân viên và quán. 
+
+ ✓ Trong thời gian qua, BiCi đã cung cấp đến thị trường Đà Nẵng nói riêng và cả nước nói chung hàng chục nghìn các sản phẩm đồng phục công ty khác nhau. Trong đó, các doanh nghiệp hoạt động trong rất nhiều lĩnh vực, từ những quán nhậu như Dê Hậu, cho đến những công ty hoạt động về nhà hàng, quán cafe, hay những công ty có lượng nhân viên văn phòng lớn.
+
+ ✓ Chúng tôi cam kết chỉ sử dụng dòng chất liệu loại tốt trong quá trình sản xuất, chính vì sự uy tín này, BiCi luôn nhận được sự yêu mến nhiệt thành từ nhiều tổ chức, cá nhân. Bạn có thể lựa chọn chất vải phù hợp với tính chất kinh doanh và hoạt động của nhân viên, tạo sự thoải mái và hình ảnh chuyên nghiệp cho nhân viên, hơn cả là điều mà doanh nghiệp bạn muốn hướng đến. 
+
+ ✓ Khách hàng khi quan tâm đến đồng phục cho nhân viên quán nhậu - Đồng phục Công ty hãy liên hệ ngay với chúng tôi nhé!
