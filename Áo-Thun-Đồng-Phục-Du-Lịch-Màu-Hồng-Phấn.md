@@ -1,6 +1,6 @@
 Áo thun đồng phục du lịch màu hồng phấn với hình in màu sắc, ngộ nghĩnh và vô cùng đáng yêu. Vậy, làm sao để có những hình in dễ thương như vậy trên mỗi chiếc áo du lịch nhóm? Hôm nay hãy cùng đồng phục BiCi tìm hiểu về kỹ thuật in lụa trên áo nhé! Bạn sẽ có cho mình những thông tin thú vị và việc chọn lựa cho mình mẫu áo đồng phục du lịch sẽ trở nên rất dễ dàng. 
 
-1. Đặc điểm áo thun đồng phục du lịch màu hồng phấn
+**1. Đặc điểm áo thun đồng phục du lịch màu hồng phấn**
 
 ✓ Hình in ngộ nghĩnh dễ thương, sắp xếp hài hòa, lạ mắt, thể hiện được không khí mùa hè và du lịch. 
 
@@ -10,9 +10,7 @@
 
 ✓ Chất vải thun cotton 4 chiều co giãn, thuận tiện cho mọi hoạt động của người mặc. 
 
->>> Đừng bỏ lỡ: 100+ mẫu áo đồng phục nhóm hiện đại trẻ trung
-
-2. Kỹ thuật in lụa trên áo du lịch nhóm
+**2. Kỹ thuật in lụa trên áo du lịch nhóm**
 
 ✓ In lụa trên vải là một kiểu in không còn xa lạ và tương đối phổ biến hiện nay. Đúng như tên gọi của chúng, in lụa sử dụng khuôn in làm bằng tơ lụa, dù được sử dụng máy móc hiện đại nhưng cần sự khéo léo và tỉ mỉ của người thợ để giúp cho ra đời những hình in đạt chuẩn. Sở dĩ, kỹ thuật in lụa lại trở nên phổ biến và được BICI.VN lựa chọn làm phương pháp in là vì kỹ thuật in này có hàng loạt những ưu điểm nổi trội so với các kỹ thuật in khác.
 
