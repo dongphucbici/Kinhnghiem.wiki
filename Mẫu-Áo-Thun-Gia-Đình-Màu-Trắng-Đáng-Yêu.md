@@ -16,6 +16,4 @@
 
 ✓ Màu trắng phù hợp với nhiều đối tượng: đối với mẫu áo thun đồng phục gia đình màu trắng, thì đây là một mẫu áo không kén chọn màu da, lại không quá nổi bật và đặc biệt thích hợp với mọi lứa tuổi, dễ dàng phối đồ. 
 
->>> Tham khảo ngay: Hướng dẫn cách bảo quản áo thun đúng cách 
-
 ✓ Một mẫu áo đẹp và đầy ý nghĩa như vậy hứa hẹn sẽ góp phần mang đến cho gia đình bạn những khoảnh khắc tuyệt vời trong những chuyến đi đầy thú vị. 
