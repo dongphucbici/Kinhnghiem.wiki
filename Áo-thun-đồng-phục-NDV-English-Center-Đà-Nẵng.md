@@ -1,6 +1,6 @@
 Áo thun đồng phục NDV English Center Đà Nẵng được trung tâm tiếng anh NDV đặt tại đồng phục BiCi vừa qua. Đây cũng là mẫu áo được khá nhiều khách hàng yêu thích bởi những ưu điểm đặc biệt của nó. Cùng tìm hiểu về mẫu áo đồng phục này bạn nhé. Đây thật sự là một gợi ý hay ho để bạn suy nghĩ và tạo nên mẫu đồng phục nhân viên riêng biệt và chuyên nghiệp cho thương hiệu của mình. 
 
-_1. 3 ưu điểm của mẫu áo đồng phục NDV English Center Đà Nẵng_
+**1. 3 ưu điểm của mẫu áo đồng phục NDV English Center Đà Nẵng**
 
 ✓ Thiết kế đơn giản: mẫu áo được thiết kế đơn giản với cổ tròn, tay ngắn đơn giản nhưng mang phong cách trẻ trung đầy năng động. Mẫu thiết kế này phù hợp với nhiều đối tượng yêu thích sự nhẹ nhàng và sự trẻ trung. 
 
