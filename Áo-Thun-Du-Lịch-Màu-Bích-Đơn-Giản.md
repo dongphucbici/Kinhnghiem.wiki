@@ -17,6 +17,4 @@
 
 ✓ Tạo hình ảnh về một tập thể đoàn kết, vững mạnh. Ngoài ra, nếu là công ty thì sẽ góp phần xây dựng vững chắc hình ảnh của công ty trong mắt nhân viên và cũng như người ngoài khi nhìn vào.
 
->>> Đi du lịch tập thể mà có thêm những phụ kiện đi kèm khi diện áo nhóm thì còn gì bằng, cùng tham khảo đồng phục mũ nhóm siêu chất nhé. 
-
 ✓ Đặc biệt, du lịch tập thể sẽ giúp giảm các chi phí, như: ăn uống, phòng nghỉ, phương tiện đi lại,..
