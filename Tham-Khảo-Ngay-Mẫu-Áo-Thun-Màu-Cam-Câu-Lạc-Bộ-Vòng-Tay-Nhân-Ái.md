@@ -14,7 +14,7 @@ Mẫu áo thun màu cam câu lạc bộ vòng tay nhân ái - Vừa qua câu l�
 
 ✓  Logo với trái tim màu đỏ được tin trên nền trắng tròn ở trước ngực. Đồng thời, dòng chữ “Vòng tay nhân ái” hình cung màu vàng được in ở sau áo. Đây được coi như biểu tượng của một câu lạc bộ. Cũng là tinh thần chung mà tất cả các thành viên trong câu lạc bộ cùng nhau hướng tới. 
 
-Về kiểu dáng
+**Về kiểu dáng**
 
 ✓ Mẫu áo đồng phục câu lạc bộ được thiết kế với kiểu dáng khá đơn giản. Cổ bẻ tay cộc ngay bắp tay, mang đến nét lịch sự nhưng không kém phần trẻ trung năng động cho mỗi thành viên khi mang vào. 
 
