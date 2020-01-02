@@ -13,6 +13,7 @@ Ngày kỷ niệm về thăm trường xưa với chiếc áo thun kỷ niệm 5
 Kênh liên hệ 
 
 ✓  Website: https://www.bici.vn
+
 ✓ Fanpage: https://www.facebook.com/dongphucBICI/
 
 ✓  Nếu bạn đang chuẩn bị cho ngày lễ kỷ niệm về thăm trường xưa và muốn đặt ngay một mẫu áo đồng phục xanh chuối nói trên thì bạn có thể nhấc điện thoại lên và gọi đến đường dây nóng để được tư vấn miễn phí. Hoặc bạn cũng có thể được nhận tư vấn và đặt hàng qua website hay fanpage của công ty. BICI luôn sẵn sàng cung cấp cho bạn những mẫu áo đồng phục tốt nhất mà bạn cần. 
